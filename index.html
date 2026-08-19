@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Grade Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Student Grade Tracker</h1>
+      <p class="subtitle">Add subjects and grades to see your average and pass/fail status.</p>
+    </header>
+
+    <form id="grade-form" class="grade-form">
+      <input type="text" id="subject" placeholder="Subject (e.g. Math)" required />
+      <input type="number" id="grade" placeholder="Grade (0-100)" min="0" max="100" required />
+      <button type="submit">Add Grade</button>
+    </form>
+
+    <table id="grade-table">
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Grade</th>
+          <th>Status</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="grade-body">
+        <!-- rows added by JS -->
+      </tbody>
+    </table>
+
+    <p id="empty-state" class="empty-state">No grades added yet.</p>
+
+    <section class="summary">
+      <div class="summary-card">
+        <span class="summary-label">Average</span>
+        <span id="average" class="summary-value">—</span>
+      </div>
+      <div class="summary-card">
+        <span class="summary-label">Overall Status</span>
+        <span id="overall-status" class="summary-value">—</span>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
